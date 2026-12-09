@@ -379,6 +379,7 @@ A number of studies have been conducted on text-to-image synthesis techniques th
 [<u><🎯Back to Top></u>](#head-content)
 
    * <span id="head-ti2i"> **Text+Image/Video → Image/Video** </span> 
+       * (NeurIPS 2026 Evaluations and Datasets) **LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis**, Haoxiang Cao et al. [[Paper](https://arxiv.org/abs/2611.06856)] [[Project](https://www.long-banana.com/)] [[Code](https://github.com/TIGER-AI-Lab/LongBanana)]
        * (SIGGRAPH Asia 2026) **SIA: Selective Image Analogy**, Amir Alimohammadi et al. [[Project](https://selective-image-analogy.github.io/)] [[Code](https://github.com/alimohammadiamirhossein/selective-image-analogy)]
        * (SIGGRAPH 2025) **Cora: Correspondence-aware Image Editing Using Few-Step Diffusion**, Amir Alimohammadi et al. [[Paper](https://arxiv.org/abs/2505.23907)] [[Project](https://cora-edit.github.io/)] [[Code](https://github.com/alimohammadiamirhossein/cora)]
        * (arXiv preprint 2025) **In-Context Edit: Enabling Instructional Image Editing with In-Context Generation in Large Scale Diffusion Transformer**, Zechuan Zhang et al. [[Paper](https://arxiv.org/abs/2504.20690)] [[Project](https://river-zhang.github.io/ICEdit-gh-pages/)] [[Code](https://github.com/River-Zhang/ICEdit)]
