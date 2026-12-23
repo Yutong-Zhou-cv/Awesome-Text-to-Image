@@ -175,6 +175,7 @@ A number of studies have been conducted on text-to-image synthesis techniques th
 [<u><🎯Back to Top></u>](#head-content)
 
 * <span id="head-2026"> **2026**  </span> 
+     * (CVPR 2026) **MultiBanana: A Challenging Benchmark for Multi-Reference Text-to-Image Generation**, Yuta Oshima et al. [[Paper](https://arxiv.org/abs/2511.22989)] [[Code](https://github.com/matsuolab/multibanana)] [[Dataset](https://huggingface.co/datasets/kohsei/MultiBanana-Benchmark)]
 
 * <span id="head-2025"> **2025**  </span> 
      * (arXiv preprint 2025) **GenExam: A Multidisciplinary Text-to-Image Exam**, Zhaokai Wang et al. [[Paper](https://arxiv.org/abs/2509.14232)]
